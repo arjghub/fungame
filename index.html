@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>fungame</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <h1>fungame</h1>
+      <p class="subtitle">Collect stars, dodge blobs, beat the clock.</p>
+
+      <section class="hud">
+        <div>Score: <span id="score">0</span></div>
+        <div>Time: <span id="time">45</span>s</div>
+        <div>Best: <span id="best">0</span></div>
+      </section>
+
+      <canvas id="game" width="720" height="420" aria-label="fungame canvas"></canvas>
+
+      <section class="controls">
+        <button id="startBtn" type="button">Start</button>
+        <button id="restartBtn" type="button">Restart</button>
+      </section>
+
+      <p id="message">Press Start. Move with Arrow Keys or WASD.</p>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
